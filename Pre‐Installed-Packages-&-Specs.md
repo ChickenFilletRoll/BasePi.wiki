@@ -1,5 +1,4 @@
 
-```markdown
 # Pre-Installed Packages & Specs 🛠️
 
 ## System Defaults
