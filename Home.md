@@ -9,7 +9,7 @@ It is designed as a clean, bloat-free starting point for custom Raspberry Pi pro
 ## 📚 Wiki Navigation
 
 * **[[Getting Started & Flashing]]** — How to download, flash onto ChromeOS/Windows/macOS, and boot BasePi for the first time.
-* **[[Pre-Installed Packages & Specs]]** — Full breakdown of system defaults, credentials, and included CLI/GPIO tools.
+* **[[Pre Installed Packages & Specs]]** — Full breakdown of system defaults, credentials, and included CLI/GPIO tools.
 * **[[How to Build & Customize]]** — How to fork BasePi, add custom packages/scripts, and compile your own OS in the cloud.
 
 ---
