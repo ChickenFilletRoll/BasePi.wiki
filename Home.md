@@ -15,6 +15,6 @@ It is designed as a clean, bloat-free starting point for custom Raspberry Pi pro
 ---
 
 ## 🎯 Project Philosophy
-1. **Ready Out of the Box:** Pre-built disk images are available directly on the [Releases page](https://github.com/ChickenFilletRoll/BasePi/releases/tag/BETA "BasePi Beta V0.1 Release")—no compiling required [0.1.4].
+1. **Ready Out of the Box:** Pre-built disk images are available directly on the [Releases page](https://github.com/ChickenFilletRoll/BasePi/releases "BasePi Release")—no compiling required [0.1.4].
 2. **No Desktop Bloat:** Ships with `stage0` through `stage2` only, keeping RAM and storage free for your own applications [0.1.4].
 3. **Modular by Design:** Extend BasePi cleanly by adding new `pi-gen` stages or creating feature branches.
