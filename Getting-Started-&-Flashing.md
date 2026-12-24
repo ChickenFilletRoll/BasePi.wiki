@@ -1,9 +1,10 @@
 # Getting Started & Flashing 💾
 
 ## 1. Download the Image
-1. Go to the [BasePi Beta V0.1 Release page](https://github.com/ChickenFilletRoll/BasePi/releases/tag/BETA "BasePi Beta V0.1 Release") [0.1.4].
-2. Under **Assets**, download **`BasePi-Chromebook.zip`** [0.1.4].
-3. Extract the archive to get **`BasePi.bin`** [0.1.4].
+1. Go to the [BasePi Releases Page](https://github.com/ChickenFilletRoll/BasePi/releases "BasePi Releases") [0.1.4].
+2. Choose the latest release.
+3. Under **Assets**, download **`BasePi-Chromebook.zip`** [0.1.4].
+4. Extract the archive to get **`BasePi.bin`** [0.1.4].
 
 ---
 
